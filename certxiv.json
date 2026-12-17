@@ -1,0 +1,8 @@
+{
+  "checks": [
+    {
+      "run": "check_detection.py",
+      "timeout_seconds": 60
+    }
+  ]
+}
